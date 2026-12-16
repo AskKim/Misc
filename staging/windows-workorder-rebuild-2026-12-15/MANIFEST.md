@@ -22,11 +22,15 @@ Source base: `origin/main` `1248f8cb7` (rechecked on `10664298f`), 2026-12-15.
    | [`agent/findings/WINDOWS_SHELL_FRESH_EYES_2026-12-15.md`](./agent/findings/WINDOWS_SHELL_FRESH_EYES_2026-12-15.md) | Windows shell fresh-eyes audit (Bea 20:22 and Bo 21:20, read only): sign-in cannot complete and takes the window, the print window boots the whole app a second time, Save cancel reads as an error, file and storage key gaps, no CSP, version and workflow drift, open Windows-run checks; the rebuilt work order workorder-windows-installer.yaml is built from this page. |
    ```
 
-2. `docs/agent/state/windows-installer-phase-1-2026-12-15.md`: after the sentence ending
-   "sign-in stays untested until she does." add one sentence: "The work order was rebuilt on
-   2026-12-15 (see docs/agent/findings/WINDOWS_SHELL_FRESH_EYES_2026-12-15.md): registering the URI
-   is necessary and not enough, because the row that builds the system-browser launch, the loopback
-   listener and the hand-back was missing and is now in the order."
+2. `docs/agent/state/windows-installer-phase-1-2026-12-15.md`: two fixes, both in PART 1.
+   - Replace the words "so the shell was not built, run or measured" with "so the shell has not been
+     run or measured on Windows; it was built by run 49501968556 on main 4ded958a8 (see
+     windows-installer-build-2026-12-15.md)" — the page contradicts the build page as it stands.
+   - After the sentence ending "sign-in stays untested until she does." add one sentence: "The work
+     order was rebuilt on 2026-12-15 (see docs/agent/findings/WINDOWS_SHELL_FRESH_EYES_2026-12-15.md):
+     registering the URI is necessary and not enough, because the row that builds the
+     system-browser launch, the loopback listener and the hand-back was missing and is now in the
+     order."
 
 3. `docs/agent/rules/START_FAST.md`: in "Where the rest sits", after the line
    "- Cheaper route and skip list: `docs/agent/rules/AGENT_READING_MAP.md`" add:
