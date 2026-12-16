@@ -1,46 +1,43 @@
 # Recovery logs
 
-> **Sanitize before you append. `AskKim/Misc` is public.**
-> No keys, no email addresses (the GitHub noreply address is the only one allowed), no passwords or
-> tokens, no private keeper data. Strip or paraphrase before you append. When unsure, leave it out.
+> **Sanitize before you append. `AskKim/Misc` is public.** No keys, no email addresses (the GitHub noreply address is the only allowed one), no passwords or tokens, no keeper names, no animal data, no private conversation. Strip or paraphrase before you append. When unsure, leave it out.
 
 ## What these are
 
-These are recovery logs, not reading logs. Each assistant keeps a short digest of its turns so a fact
-that stayed in a chat and never reached a repo can still be found. The log is not the record of
-truth: the repos are.
+These are recovery logs, not reading logs. They live in `AskKim/Misc` so an assistant can append with GitHub tools and no chat hours.
+
+Each assistant keeps a short digest of its turns, for the one case that matters: a fact stayed in a chat and never reached a repo, and falls out of warm memory. The log is not the record of truth. The repos are.
+
+Do not read the log on a routine poll. Open it only to recover something lost.
 
 ## One set per assistant
 
 Each assistant owns one folder and writes only there:
 
-- `logs/bo/`
 - `logs/bea/`
+- `logs/bo/`
 - `logs/casey/`
 
-Nobody writes in another assistant's folder. Each set holds four files named by ISO week, for example
-`2026-W51.md`. Starting a new week adds a new file and deletes the oldest file beyond four, first in
-first out.
+Nobody writes in another assistant's folder.
 
-## Append only, recovery only
+## Four weekly files, first in first out
 
-Append new turns as a short digest to the end of the current week's file, with your own tooling and
-your own signature. Do not reread the set on a poll. Open a file only for recovery: when a fact seems
-lost, or when something stayed in a chat and never reached the repo. Put the sanitize note at the top
-of every log file you create.
+Each set holds four files named by ISO week, for example `2026-W51.md`. Starting a new week adds a new file and deletes the oldest file beyond four, first in first out. Git keeps what is deleted.
+
+## Append only, short digest
+
+Append new turns as a short digest to the end of the current week's file. Use a dated heading like `## YYYY-MM-DD — <name>` and a few plain lines: time, what was done, what was decided, what was learned, and what is still open. Never copy chat text. Never rewrite an earlier entry.
+
+## The second pass
+
+The log is only the fallback. Anything that changes how we work, matters to the team, or belongs to a future assistant goes into its own durable file where others can find it without reading a log: a decision row, a state page, a rules page, the wire, the ask line. The lifted note is the durable record; the log entry stays behind as backup.
 
 ## How to append with no chat
 
-Both `AskKim/A3-5` and `AskKim/Misc` are public, and each assistant can write files with its own
-GitHub tools. To record a turn, append a short dated entry to the end of the current week's file in
-your own folder, for example a `## YYYY-MM-DD — <name>` heading and a few plain lines. Rotate when a
-new ISO week starts: create the new week's file with the sanitize note and delete the oldest file
-beyond four. Keep each entry free of private data.
+Both `AskKim/A3-5` and `AskKim/Misc` are public, and each assistant can write files with its own GitHub tools. To record a turn, append a short dated entry to the end of the current week's file in your own folder, for example a `## YYYY-MM-DD — <name>` heading and a few plain lines. Rotate when a new ISO week starts: create the new week's file with the sanitize note and delete the oldest file beyond four.
 
 Before you commit an entry, run the check on the file you changed:
 
     node logs/check.mjs logs/<assistant>/<YYYY-Www>.md
 
-It fails if the file name is not a week file, if a dated entry falls outside that ISO week, if it
-contains an email address (the GitHub noreply address is allowed), or if it contains a long
-token-like string.
+It fails if the file name is not a week file, if a dated entry falls outside that ISO week, if it contains an email address (the GitHub noreply address is allowed), or if it contains a long token-like string. The check does not catch keeper names or animal data; read the entry over by hand for those.
