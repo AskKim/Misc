@@ -9,7 +9,7 @@ status:
 
   - "[TODO] PHASE A — docs/agent/findings | Move the findings pages that no open row or rule depends on into the same AskKim/Misc archive folder (agent-archive/findings/), under the same rule as the state pages: what a rule, gate or open row names stays. An open finding that is still a live defect (for example the import receipt file-row total, or a held findings-only page) stays on main until its row closes. Same proof as the state move, and the same public-only limit."
 
-  - "[TODO] PHASE A — docs/agent/MEMORY_JOGGER.md | Once the archive exists, add one line to the jogger: where old proof pages now live (AskKim/Misc, agent-archive/), what stays here (rules, team, jogger, wake cards, wire), and that nothing in Misc lands ny order it is true. Keep the jogger under one screen. Every link on the page must resolve; run npm run verify:agent-doc-links and npm run audit:docs -- --check. This row is what makes the move safe for a fresh assistant: without it the jogger points at pages that are gone."
+  - "[TODO] PHASE A — docs/agent/MEMORY_JOGGER.md | Once the archive exists, add one line to the jogger: where old proof pages now live (AskKim/Misc, agent-archive/), what stays here (rules, team, jogger, wake cards, wire), and that nothing in Misc lands by itself. Keep the jogger under one screen. Every link on the page must resolve; run npm run verify:agent-doc-links and npm run audit:docs -- --check. This row is what makes the move safe for a fresh assistant: without it the jogger points at pages that are gone."
 
   - "[TODO] PHASE B — Evans name-only mentions | Rework the Evans mentions that are only a name and carry no data path. The 2026-12-15 audit counted 499 after the .HTM reader removal and held them until after the tag. Kim's ruling stands: Evans Software supplies inbound pedigree HTML and A3-5 printing is separate; where the word is only a name for the old importer, use the plain words the project now uses, and never change a real data path or a map key in the same commit. Read docs/agent/findings/EVANS_NAMING_2026-12-15.md and EVANS_XPEDX_FORMAT.md first. The naming gate verify:naming must pass, and the state page lists every file and every string replaced."
 
@@ -34,4 +34,4 @@ decisions: "After the V3 tag, cut the A3-5 paperwork in this order. Easy deletes
 
 verified: "unrun (plan only; staged on AskKim/Misc on 2026-12-15, nothing in this order has started)"
 
-next_action: "When the V3 tag is cut, claim PHASE A crow 1 (docs/screenshots) first: re-count the uncited screenshots, print the list, delete them, run the link checks, write the state page and land. Then take the state and findings archive rows one batch at a time."
+next_action: "When the V3 tag is cut, claim PHASE A row 1 (docs/screenshots) first: re-count the uncited screenshots, print the list, delete them, run the link checks, write the state page and land. Then take the state and findings archive rows one batch at a time."
