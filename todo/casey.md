@@ -1,4 +1,4 @@
-> **SANITIZE FIRST — `AskKim/Misc` is public.** No keys, no email addresses (the GitHub noreply
+> **SANITIZE FIRST — `AskKim/staging` is public.** No keys, no email addresses (the GitHub noreply
 > address is the only one allowed), no passwords or tokens, no private keeper data. Strip or
 > paraphrase before you append. When unsure, leave it out.
 

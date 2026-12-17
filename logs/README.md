@@ -1,10 +1,10 @@
 # Recovery logs
 
-> **Sanitize before you append. `AskKim/Misc` is public.** No keys, no email addresses (the GitHub noreply address is the only allowed one), no passwords or tokens, no keeper names, no animal data, no private conversation. Strip or paraphrase before you append. When unsure, leave it out.
+> **Sanitize before you append. `AskKim/staging` is public.** No keys, no email addresses (the GitHub noreply address is the only allowed one), no passwords or tokens, no keeper names, no animal data, no private conversation. Strip or paraphrase before you append. When unsure, leave it out.
 
 ## What these are
 
-These are recovery logs, not reading logs. They live in `AskKim/Misc` so an assistant can append with GitHub tools and no chat hours.
+These are recovery logs, not reading logs. They live in `AskKim/staging` so an assistant can append with GitHub tools and no chat hours.
 
 Each assistant keeps a short digest of its turns, for the one case that matters: a fact stayed in a chat and never reached a repo, and falls out of warm memory. The log is not the record of truth. The repos are.
 
@@ -34,7 +34,7 @@ The log is only the fallback. Anything that changes how we work, matters to the 
 
 ## How to append with no chat
 
-Both `AskKim/A3-5` and `AskKim/Misc` are public, and each assistant can write files with its own GitHub tools. To record a turn, append a short dated entry to the end of the current week's file in your own folder, for example a `## YYYY-MM-DD — <name>` heading and a few plain lines. Rotate when a new ISO week starts: create the new week's file with the sanitize note and delete the oldest file beyond four.
+Both `AskKim/A3-5` and `AskKim/staging` are public, and each assistant can write files with its own GitHub tools. To record a turn, append a short dated entry to the end of the current week's file in your own folder, for example a `## YYYY-MM-DD — <name>` heading and a few plain lines. Rotate when a new ISO week starts: create the new week's file with the sanitize note and delete the oldest file beyond four.
 
 Before you commit an entry, run the check on the file you changed:
 
