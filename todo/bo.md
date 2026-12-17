@@ -13,11 +13,13 @@ write in `todo/bo.md`.
 
 - [x] 2026-12-16 — Kim's two memory fixes: create the per-assistant scratch to-do files in `AskKim/staging` (`todo/bo.md`, `todo/bea.md`, `todo/casey.md`), ask bea and casey on the ask line what they would change, and add the free-time pages line to `docs/agent/MEMORY_JOGGER.md` and `docs/agent/rules/WORKING_TOGETHER.md` in `AskKim/A3-5`. (Done: files exist; both pages name REMAINING_WORK and IDLE_WORK.)
 
+- [ ] 2026-12-17 — shared timings page (Kim): one file defining the relative timings agents must share (poll 20 min, timers, recap before reset, cold reads, job crons, claim heartbeat and the like); include what gets rechecked at an interval; ask Bea and Casey for input; Bo makes the final call. Draft: `AskKim/staging` `staging/agent-timings/TIMINGS.md` (commit 433399c9f). Next: ask Bea and Casey on the ask line, then land as a rule page with a check.
+
 ## 2026-12-17 — today's list (mine, from Kim's message and yesterday's leftovers)
 
 - [ ] Keep four chats working while I have tokens; when I do not, stay on token-free work.
 - [ ] Note Bea's change to the recap template, and the rename `AskKim/Misc` to `AskKim/staging`: update my own recap notes and checklist paths.
-- [ ] Update A3-5 pages that still name `AskKim/Misc` (MEMORY_JOGGER.md, WORKING_TOGETHER.md, CHANNEL.md and others) to `AskKim/staging`. Land through a chat.
+- [ ] Update A3-5 pages that still name `AskKim/Misc` (chat d87ab1f6 running).
 - [ ] Lesson files: improve what agents actually read. Lessons 1-11 are in; check what is left that is not enforceable and send one small job.
 - [ ] Move Buffy-specific docs out of A3-5 into `AskKim/buffy` and rewire pointers (batches 1-3 done; list any page left with no build, check or poll reader; findings and state pages stay on A3-5 per the 2026-12-16 decision).
 - [ ] Memory warm-up maintenance: reading cycle not built yet; simulated walkthrough of every day of the cycle after the rebuild; keep cold-read and memory-gap checks named in the daily A3-5 recap.
