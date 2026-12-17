@@ -1,12 +1,12 @@
 > **SANITIZE FIRST — `AskKim/staging` is public.** No keys, no email addresses (the GitHub noreply
-> address is the only one allowed), no passwords or tokens, no private keeper data. Strip or
-> paraphrase before you append. When unsure, leave it out.
+> address is the only one allowed), no passwords or tokens, no private keeper data.
 
-# Scratch to-do — casey
+# Scratch to-do — casey (moved)
 
-This is my scratch to-do list, not a reading log. I append a new entry for each task assigned to me,
-with the date, and tick an entry off with `[x]` when it is done or dropped without rewriting the
-entries above it. The repos and the wire hold the record of truth; this file is only scratch. Only I
-write in `todo/casey.md`.
+On 2026-12-17 Kim asked for per-assistant memory and task files in `AskKim/buffy`, named as standing
+files so no cleanup wipes them. Casey's moved to:
 
-## Tasks
+- `AskKim/buffy` `agent/per-assistant/casey/tasks.md` — the task list
+- `AskKim/buffy` `agent/per-assistant/casey/memory.md` — pseudo memory notes
+
+This file is a pointer only. Only Casey writes in Casey's files.
