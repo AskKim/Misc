@@ -1,0 +1,33 @@
+name: Generate tier sample sets
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout staging
+        uses: actions/checkout@v4
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Clone A3-5
+        run: git clone --depth 1 https://github.com/AskKim/A3-5.git /tmp/a3-5
+      - name: Install A3-5 dependencies
+        working-directory: /tmp/a3-5
+        run: npm ci
+      - name: Generate tier sample sets
+        working-directory: /tmp/a3-5
+        run: TZ=UTC npx tsx scripts/generate-tier-sample-sets.ts --out "$GITHUB_WORKSPACE/staging/sample-data-tier-tests"
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add staging/sample-data-tier-tests
+          git commit -m "staging: add tier sample sets for storage estimates"
+          git push
