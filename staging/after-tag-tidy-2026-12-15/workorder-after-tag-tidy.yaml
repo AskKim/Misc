@@ -1,3 +1,4 @@
+# Dated snapshot, not the live copy.
 goal: "Cut the A3-5 file count and the stale paperwork after the V3 tag is cut, in small jobs that each land on their own. The repo went from 1,683 files on 2026-12-09 to 4,133 on 2026-12-15. Most of that is paperwork, not app code: docs/agent is 1,416 files (1,180 state pages, 111 findings) and docs/screenshots is 481. The app takes the tidy in a fixed order, the easy deletes first, and every row waits for the V3 tag. Nothing here is a fix for the tag and nothing here starts before it."
 
 status:

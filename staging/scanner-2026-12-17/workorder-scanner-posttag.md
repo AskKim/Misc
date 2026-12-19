@@ -1,3 +1,4 @@
+*Dated snapshot, not the live copy.*
 # WO: SCANNER-POSTTAG-1 — scanner cleanup and hardening after the V3 tag
 
 **POST V3 TAG. DO NOT START ANY ROW BEFORE THE V3 TAG HAS LANDED AND KIM HAS SAID GO.** This header is deliberately loud so an agent who finds this file on its own knows it waits.

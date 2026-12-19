@@ -1,3 +1,4 @@
+*Dated snapshot, not the live copy.*
 # WO: SCANNER-PRETAG-1 — scanner bugs to fix before the V3 tag
 
 **Target release:** v0.1.0-alpha.3 (before the V3 tag).

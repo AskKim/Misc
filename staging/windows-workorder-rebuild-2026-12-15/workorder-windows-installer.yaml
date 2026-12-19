@@ -1,3 +1,4 @@
+# Dated snapshot, not the live copy.
 goal: Ship the Tauri v2 Windows shell as a working Windows app: fix the Phase 1 defects so sign-in, printing and saving work inside the shell, prove the Phase 1 rows on a real Windows run, then add the Phase 2 and Phase 3 extras on Kim's word. Rebuilt 2026-12-15 from the current tree after two fresh-eyes audits (docs/agent/findings/WINDOWS_SHELL_FRESH_EYES_2026-12-15.md); the old order named loopback OAuth as a decision but gave no row to build it.
 
 status:

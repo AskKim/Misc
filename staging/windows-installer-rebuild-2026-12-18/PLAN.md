@@ -1,3 +1,4 @@
+*Dated snapshot, not the live copy.*
 # PLAN — Windows installer rebuild as one project
 
 From Kim, 2026-12-18 00:53 CST, passed on by Casey. Staged by Casey; updated by Bea 01:04 CST.
