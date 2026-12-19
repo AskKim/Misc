@@ -17,6 +17,7 @@ Each assistant owns one folder and writes only there:
 - `logs/bea/`
 - `logs/bo/`
 - `logs/casey/`
+- `logs/dana/`
 
 Nobody writes in another assistant's folder.
 
