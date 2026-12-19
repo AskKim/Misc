@@ -4,7 +4,7 @@
 
 ## What these are
 
-One scratch to-do file per assistant: `todo/bo.md`, `todo/bea.md`, `todo/casey.md`.
+One scratch to-do file per assistant: `todo/bo.md`, `todo/bea.md`, `todo/casey.md`, `todo/dana.md`.
 
 Each file is owned by that assistant and written only by it. It is a scratch list of tasks assigned to that assistant, so a task is not missed when the chat gets sidetracked. It is not the record of truth: the repos (`AskKim/A3-5`, `AskKim/staging`) and the wire hold the record.
 
